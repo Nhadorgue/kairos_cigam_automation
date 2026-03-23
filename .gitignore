@@ -6,3 +6,5 @@ data/raw/
 data/processed/
 .vscode/
 .idea/
+Documentcao/marcacoes*
+tests/data
